@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{% if page.title %}{{ page.title }} — {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
+    <meta name="author" content="{{ site.author | default: site.title }}" />
+    {% feed_meta %}
+    {% seo title=false %}
+
+    <!-- syntax highlighting CSS -->
+    <link rel="stylesheet" href="{{ '/css/syntax.css' | relative_url }}" type="text/css" />
+
+    <!-- Homepage CSS -->
+    <link rel="stylesheet" href="{{ '/css/screen.css' | relative_url }}" type="text/css" media="screen, projection" />
+  </head>
+  <body>
+    <div class="site">
+      <div class="title">
+        <a href="{{ '/' | relative_url }}">{{ site.title }}</a>
+        <a class="extra" href="{{ '/' | relative_url }}">home</a>
+        <a class="extra" href="{{ '/about/' | relative_url }}">about</a>
+      </div>
+
+      {{ content }}
+
+      <div class="footer">
+        <div class="contact">
+          <p>
+            {{ site.title }}
+            <br />
+            {{ site.description }}
+          </p>
+        </div>
+        <div class="contact">
+          <p>
+            {% if site.github_username %}
+            <a href="https://github.com/{{ site.github_username }}">github.com/{{ site.github_username }}</a><br />
+            {% endif %}
+            <a href="{{ '/feed.xml' | relative_url }}">rss / atom feed</a>
+          </p>
+        </div>
+        <div class="rss">
+          <a href="{{ '/feed.xml' | relative_url }}" title="Subscribe to RSS Feed" aria-label="Subscribe to RSS Feed">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-hidden="true">
+              <rect width="24" height="24" rx="4" fill="#f26522"/>
+              <circle cx="6.5" cy="17.5" r="2" fill="#fff"/>
+              <path d="M4.5 11.5a8 8 0 0 1 8 8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+              <path d="M4.5 6.5a13 13 0 0 1 13 13" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

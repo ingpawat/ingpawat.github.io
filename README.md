@@ -1,6 +1,6 @@
 # romantizing this wine
 
-Minimal personal blog at https://ingpawat.github.io/ built with Jekyll (Minima theme) and deployed automatically via GitHub Actions to GitHub Pages.
+Minimal personal blog at https://ingpawat.github.io/ built with Jekyll and deployed automatically via GitHub Actions to GitHub Pages.
 
 ## Add a new post
 
