@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{% if page.title %}{{ page.title }} — {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
     <meta name="author" content="{{ site.author | default: site.title }}" />
+    <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="{{ '/favicon-32x32.png' | relative_url }}" />
+    <link rel="apple-touch-icon" sizes="180x180" href="{{ '/apple-touch-icon.png' | relative_url }}" />
     {% feed_meta %}
     {% seo title=false %}
 
@@ -17,7 +20,10 @@
   <body>
     <div class="site">
       <div class="title">
-        <a href="{{ '/' | relative_url }}">{{ site.title }}</a>
+        <a class="brand" href="{{ '/' | relative_url }}">
+          <img class="site-icon" src="{{ '/images/icon.png' | relative_url }}" alt="" width="34" height="34" />
+          <span>{{ site.title }}</span>
+        </a>
         <a class="extra" href="{{ '/' | relative_url }}">home</a>
         <a class="extra" href="{{ '/about/' | relative_url }}">about</a>
       </div>

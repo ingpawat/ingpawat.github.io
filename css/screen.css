@@ -90,11 +90,27 @@ ul.posts {
   color: #a00;
   font-weight: bold;
   margin-bottom: 2em;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
 }
 
   .site .title a {
     color: #a00;
     text-decoration: none;
+  }
+
+  .site .title a.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45em;
+  }
+
+  .site .title .site-icon {
+    width: 34px;
+    height: 34px;
+    display: block;
+    object-fit: contain;
   }
 
   .site .title a:hover {
