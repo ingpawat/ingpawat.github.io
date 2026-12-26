@@ -1,0 +1,23 @@
+title: romantizing this wine
+description: >-
+  Personal notes, essays, and thoughts.
+baseurl: ""
+url: "https://ingpawat.github.io"
+github_username: ingpawat
+
+header_pages:
+  - about.md
+
+permalink: /:year/:month/:day/:title/
+
+theme: minima
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor/
